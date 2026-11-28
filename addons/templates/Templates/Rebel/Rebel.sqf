@@ -164,17 +164,17 @@ private _headgear = [
 ["headgear", _headgear] call _fnc_saveToTemplate;          //Headgear used by Rebell Ai until you have Armored Headgear.
 
 ["petrosIdentity", createHashMapFromArray [
-        ["face", "WhiteHead_27"],
+        ["face", "LivonianHead_9"],
         ["speaker", "Male04ENGB"],
         ["pitch", 1.1],
-        ["firstName", "Janu"],
-        ["lastName", "Coin"]
+        ["firstName", "Jan"],
+        ["lastName", "Dodonna"]
 ]] call _fnc_saveToTemplate;
 ["petrosPrimary", ["agd_weapons_T21", 4]] call _fnc_saveToTemplate;
 ["petrosHandgun", ["3AS_EC17_F", 5]] call _fnc_saveToTemplate;
-["petrosHeadgear", "WM_StormCap"] call _fnc_saveToTemplate;
+["petrosHeadgear", "ls_helmet_invisible_armorLevel5"] call _fnc_saveToTemplate;
 ["petrosGoggles", "ls_imperial_earPiece"] call _fnc_saveToTemplate;
-["petrosUniform", "WM_StormUniform"] call _fnc_saveToTemplate;
+["petrosUniform", "ls_orsfUniform_trooper"] call _fnc_saveToTemplate;
 /////////////////////
 ///  Identities   ///
 /////////////////////

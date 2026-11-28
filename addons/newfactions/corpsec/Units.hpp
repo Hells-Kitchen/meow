@@ -2,7 +2,6 @@ class I_soldier_F;
 class GUNIT(PAbase): I_soldier_F {
     scope = 1;
     scopeCurator = 1;
-    faction = QUOTE(ADDON);
     identityTypes[] = {"Head_Greek","Head_TK","Head_Enoch","Head_Euro","Head_Tanoan","LanguageENG_F","ls_head_randomSpecies"};
 };
 class GUNIT(law1_o_basic): GUNIT(PAbase) {

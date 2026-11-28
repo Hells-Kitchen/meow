@@ -444,63 +444,6 @@
         };
     };
 
-    class sgun_HunterShotgun_01_F;
-    class GWEAPON(BARM_Shotgun): sgun_HunterShotgun_01_F {
-        scope = 2;
-        scopeCurator = 2;
-        scopeArsenal = 2;
-        baseWeapon = QGWEAPON(BARM_Shotgun);
-        displayName = "BARM-ST12 Scattergun";
-        author = AUTHOR;
-        magazines[] = {QGVAR(BARM_mag)};
-        hiddenSelectionsTextures[] = {
-            QPATHTOF(data\weapon_textures\HunterShotgun_01_CO.paa)
-        };
-        modes[] = {"Single","Single_Close","Single_Far"};
-        class Single: Mode_SemiAuto {
-            maxRange = 50;
-            dispersion = 0.00145;
-            sounds[] = {"StandardSound"};
-            reloadTime = 0.1;
-            class StandardSound {
-                begin1[] = {QPATHTOF(sounds\shotgun\shotgun_close_1.wss), 1, 1, 1000};
-                begin2[] = {QPATHTOF(sounds\shotgun\shotgun_close_2.wss), 1, 1, 1000};
-                begin3[] = {QPATHTOF(sounds\shotgun\shotgun_close_3.wss), 1, 1, 1000};
-                begin4[] = {QPATHTOF(sounds\shotgun\shotgun_close_4.wss), 1, 1, 1000};
-                soundBegin[] = {"begin1", 0.25, "begin2", 0.25, "begin3", 0.25, "begin4", 0.25};
-            };
-        };
-        class Single_Close: Single {
-            minRange = 0;
-            minRangeProbab = 0.1;
-            midRange = 50;
-            midRangeProbab = 0.9;
-            maxRange = 100;
-            maxRangeProbab = 0.1;
-            class StandardSound {
-                begin1[] = {QPATHTOF(sounds\shotgun\shotgun_close_1.wss), 1, 1, 1000};
-                begin2[] = {QPATHTOF(sounds\shotgun\shotgun_close_2.wss), 1, 1, 1000};
-                begin3[] = {QPATHTOF(sounds\shotgun\shotgun_close_3.wss), 1, 1, 1000};
-                begin4[] = {QPATHTOF(sounds\shotgun\shotgun_close_4.wss), 1, 1, 1000};
-                soundBegin[] = {"begin1", 0.25, "begin2", 0.25, "begin3", 0.25, "begin4", 0.25};
-            };
-        };
-        class Single_Far: Single {
-            minRange = 100;
-            minRangeProbab = 0.1;
-            midRange = 200;
-            midRangeProbab = 0.9;
-            maxRange = 300;
-            maxRangeProbab = 0.1;
-            class StandardSound {
-                begin1[] = {QPATHTOF(sounds\shotgun\shotgun_dist_1.wss), 1, 1, 1000};
-                begin2[] = {QPATHTOF(sounds\shotgun\shotgun_dist_2.wss), 1, 1, 1000};
-                begin3[] = {QPATHTOF(sounds\shotgun\shotgun_dist_3.wss), 1, 1, 1000};
-                soundBegin[] = {"begin1", 0.25, "begin2", 0.25, "begin3", 0.25};
-            };
-        };
-    };
-
     class hgun_PDW2000_F;
     class EGVAR(weapon,minnoch): hgun_PDW2000_F
     {

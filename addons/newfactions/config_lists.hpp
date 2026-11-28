@@ -3,6 +3,7 @@
 
 #define ITEM_LIST \
 "agd_newfactions_vest_CorpHeavy", \
+"agd_newfactions_vest_CorpSpec", \
 "agd_newfactions_vest_CorpLight", \
 "agd_newfactions_vest_CorpMedium", \
 "agd_newfactions_vest_Corp", \
@@ -16,13 +17,70 @@
 "agd_newfactions_helmet_CorpCQCMAltRed", \
 "agd_newfactions_helmet_CorpCQCMFullRed", \
 "agd_newfactions_helmet_CorpCQCMVisorRed", \
+"agd_newfactions_helmet_CorpCQCMGrey", \
+"agd_newfactions_helmet_CorpCQCMAltGrey", \
+"agd_newfactions_helmet_CorpCQCMFullGrey", \
+"agd_newfactions_helmet_CorpCQCMVisorGrey", \
 "agd_newfactions_corpcap", \
 "agd_newfactions_uniform_law1_o", \
 "agd_newfactions_uniform_law2_o", \
 "agd_newfactions_uniform_law2_o_sql", \
 "agd_newfactions_uniform_law3_o", \
 "agd_newfactions_uniform_law3_o_sql", \
-"agd_newfactions_uniform_B1"
+"agd_newfactions_uniform_law4_o_operative", \
+"agd_newfactions_uniform_B1", \
+"agd_newfactions_uniform_imparmy_desert", \
+"agd_newfactions_uniform_imparmy_desert_r", \
+"agd_newfactions_uniform_imparmy_desert_armored", \
+"agd_newfactions_uniform_imparmy_desert_armored_r", \
+"agd_newfactions_uniform_imparmy_winter", \
+"agd_newfactions_uniform_imparmy_winter_r", \
+"agd_newfactions_uniform_imparmy_winter_armored", \
+"agd_newfactions_uniform_imparmy_winter_armored_r", \
+"agd_newfactions_uniform_stormtrooper_mud", \
+"agd_newfactions_uniform_stormtrooper_magma", \
+"agd_newfactions_uniform_stormtrooper_sand", \
+"agd_newfactions_vest_imparmy_desertvest_light", \
+"agd_newfactions_vest_imparmy_desertvest_medium", \
+"agd_newfactions_vest_imparmy_desertvest", \
+"agd_newfactions_vest_imparmy_desertvest_damaged", \
+"agd_newfactions_vest_imparmy_desertvest_h", \
+"agd_newfactions_vest_imparmy_wintervest_light", \
+"agd_newfactions_vest_imparmy_wintervest_medium", \
+"agd_newfactions_vest_imparmy_wintervest", \
+"agd_newfactions_vest_imparmy_wintervest_damaged", \
+"agd_newfactions_vest_imparmy_wintervest_h", \
+"agd_newfactions_helmet_imparmy_deserthelmet", \
+"agd_newfactions_helmet_imparmy_deserthelmet_gd", \
+"agd_newfactions_helmet_imparmy_deserthelmet_gu", \
+"agd_newfactions_helmet_imparmy_deserthelmet_gur", \
+"agd_newfactions_helmet_imparmy_deserthelmet_gdr", \
+"agd_newfactions_helmet_imparmy_winterhelmet", \
+"agd_newfactions_helmet_imparmy_winterhelmet_gd", \
+"agd_newfactions_helmet_imparmy_winterhelmet_gu", \
+"agd_newfactions_helmet_imparmy_winterhelmet_gur", \
+"agd_newfactions_helmet_imparmy_winterhelmet_gdr", \
+"agd_newfactions_helmet_Mud", \
+"agd_newfactions_helmet_Magma", \
+"agd_newfactions_helmet_Sand", \
+"agd_newfactions_vest_Storm_Medic", \
+"agd_newfactions_helmet_Storm_Medic", \
+"agd_newfactions_helmet_imparmy_winterkepi", \
+"agd_newfactions_helmet_RebHothJockey", \
+"agd_newfactions_helmet_M1_T", \
+"agd_newfactions_helmet_M1_Light_T", \
+"agd_newfactions_vest_SpacerHothHolster", \
+"agd_newfactions_vest_SpacerHoth", \
+"agd_newfactions_uniform_RebHoth", \
+"agd_newfactions_helmet_CISLight", \
+"agd_newfactions_helmet_CISMedic", \
+"agd_newfactions_helmet_CISOfficer", \
+"agd_newfactions_helmet_CISEOD", \
+"agd_newfactions_helmet_CISGREN", \
+"agd_newfactions_helmet_CISMKSM", \
+"agd_newfactions_helmet_CISSQL", \
+"agd_newfactions_helmet_CISMG", \
+"agd_newfactions_helmet_CISPilot"
 
 #define UNIT_LIST \
 "agd_newfactions_unit_PAbase", \
@@ -32,4 +90,24 @@
 "agd_newfactions_unit_law3_o_basic", \
 "agd_newfactions_unit_law3_o_sql", \
 "agd_newfactions_unit_law2_o_b1", \
-"agd_newfactions_V25"
+"agd_newfactions_unit_law4_o_operative", \
+"agd_newfactions_CorpSecV25", \
+"agd_newfactions_CorpSecAAC", \
+"agd_newfactions_CorpSecAAC_Rocket", \
+"agd_newfactions_CorpSecAAC_MRLS", \
+"agd_newfactions_CorpSecMAF", \
+"agd_newfactions_Truck_Fuel", \
+"agd_newfactions_Truck_Repair", \
+"agd_newfactions_Truck_Ammo", \
+"agd_newfactions_unit_imparmy_desert_base", \
+"agd_newfactions_unit_imparmy_desert_armored", \
+"agd_newfactions_unit_imparmy_desert_r", \
+"agd_newfactions_unit_imparmy_desert_armored_r", \
+"agd_newfactions_unit_imparmy_winter_base", \
+"agd_newfactions_unit_imparmy_winter_armored", \
+"agd_newfactions_unit_imparmy_winter_r", \
+"agd_newfactions_unit_imparmy_winter_armored_r", \
+"agd_newfactions_unit_stormtrooper_mud", \
+"agd_newfactions_unit_stormtrooper_magma", \
+"agd_newfactions_unit_stormtrooper_sand", \
+"agd_newfactions_unit_RebHoth"

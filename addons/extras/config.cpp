@@ -7,7 +7,7 @@ class CfgPatches
     {
         name = COMPONENT_NAME;
         units[] = {UNIT_LIST};
-        weapons[] = {};
+        weapons[] = {ITEM_LIST};
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {};
         author = AUTHOR;
@@ -69,6 +69,7 @@ class CfgFactionClasses
 #include "CfgWeapons.hpp"
 #include "CfgGlasses.hpp"
 #include "CfgMagazines.hpp"
+#include "CfgFaces.hpp"
 
 class Extended_InitPost_EventHandlers {
     class AGD_Blackwing_Storm {

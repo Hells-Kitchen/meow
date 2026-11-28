@@ -355,30 +355,30 @@ _sfLoadoutData set ["longRangeRadios", ["ls_sob_commando_eod_backpack"]];
 _sfLoadoutData set ["NVGs", ["ls_sob_commando_antenna_nvg","ls_sob_commando_visor_nvg","ls_cloneNVG_commando_visor_mpStealth"]];
 
 _sfLoadoutData set ["slRifles", [
-["agd_weapons_DC17M_F", "", "", "", ["3AS_100Rnd_EC40_mag","3AS_AntiArmour_mag","3AS_5Rnd_EC80_mag"], [], ""]
+["agd_weapons_DC17M_F", "", "", "", ["agd_mag_dc17m_b","3AS_AntiArmour_mag","agd_mag_dc17ms_b"], [], ""]
 ]];
 _sfLoadoutData set ["rifles", [
-["agd_weapons_DC17M_F", "", "", "", ["3AS_100Rnd_EC40_mag","3AS_AntiArmour_mag","3AS_5Rnd_EC80_mag"], [], ""]
+["agd_weapons_DC17M_F", "", "", "", ["agd_mag_dc17m_b","3AS_AntiArmour_mag","agd_mag_dc17ms_b"], [], ""]
 ]];
 _sfLoadoutData set ["carbines", [
-["agd_weapons_DC17M_F", "", "", "", ["3AS_100Rnd_EC40_mag","3AS_AntiArmour_mag","3AS_5Rnd_EC80_mag"], [], ""]
+["agd_weapons_DC17M_F", "", "", "", ["agd_mag_dc17m_b","3AS_AntiArmour_mag","agd_mag_dc17ms_b"], [], ""]
 ]];
 _sfLoadoutData set ["grenadeLaunchers", [
-["agd_weapons_DC17M_F", "", "", "", ["3AS_100Rnd_EC40_mag","3AS_AntiArmour_mag","3AS_5Rnd_EC80_mag"], [], ""]
+["agd_weapons_DC17M_F", "", "", "", ["agd_mag_dc17m_b","3AS_AntiArmour_mag","agd_mag_dc17ms_b"], [], ""]
 ]];
 
 _sfLoadoutData set ["SMGs", [
-["agd_weapons_DC17M_F", "", "", "", ["3AS_100Rnd_EC40_mag","3AS_AntiArmour_mag","3AS_5Rnd_EC80_mag"], [], ""]
+["agd_weapons_DC17M_F", "", "", "", ["agd_mag_dc17m_b","3AS_AntiArmour_mag","agd_mag_dc17ms_b"], [], ""]
 ]];
 
 private _mgs = [
-    ["agd_weapons_DC17M_F", "", "", "", ["3AS_100Rnd_EC40_mag","3AS_AntiArmour_mag","3AS_5Rnd_EC80_mag"], [], ""]
+    ["agd_weapons_DC17M_F", "", "", "", ["agd_mag_dc17m_b","3AS_AntiArmour_mag","agd_mag_dc17ms_b"], [], ""]
 ];
 
 _sfLoadoutData set ["machineGuns", _mgs];
 
 _sfLoadoutData set ["marksmanRifles", [
-    ["agd_weapons_DC17M_F", "", "", "", ["3AS_100Rnd_EC40_mag","3AS_AntiArmour_mag","3AS_5Rnd_EC80_mag"], [], ""]
+    ["agd_weapons_DC17M_F", "", "", "", ["agd_mag_dc17m_b","3AS_AntiArmour_mag","agd_mag_dc17ms_b"], [], ""]
 ]];
 _sfLoadoutData set ["sniperRifles", [
 ["agd_weapons_firepuncher", "", "3AS_Imp_Light_E11", "ls_cows_mercenarySniper_scope", [], [], "3AS_Imp_Bipod_DLT19"]
@@ -567,44 +567,44 @@ _militaryLoadoutData set ["atBackpacks", ["JLTS_Clone_backpack_eod"]];
 _militaryLoadoutData set ["longRangeRadios", ["JLTS_Clone_backpack_RTO"]];
 
 _militaryLoadoutData set ["slRifles", [
-["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", [], [], ""],
-["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", [], [], ""],
-["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", [], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell"], ""],
-["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", [], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell"], ""]
+["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", ["agd_mag_dc15c_b"], [], ""],
+["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", ["agd_mag_dc15a_b"], [], ""],
+["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", ["agd_mag_dc15s_b"], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell"], ""],
+["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", ["agd_mag_dc15s_b"], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell"], ""]
 ]];
 _militaryLoadoutData set ["rifles", [
-["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", [], [], ""],
-["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", [], [], ""]
+["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", ["agd_mag_dc15c_b"], [], ""],
+["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", ["agd_mag_dc15a_b"], [], ""]
 ]];
 _militaryLoadoutData set ["carbines", [
-["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", [], [], ""],
-["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", [], [], ""]
+["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", ["agd_mag_dc15c_b"], [], ""],
+["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", ["agd_mag_dc15a_b"], [], ""]
 ]];
 _militaryLoadoutData set ["grenadeLaunchers", [
-["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", [], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell"], ""],
-["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_2", [], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell"], ""]
+["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", ["agd_mag_dc15s_b"], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell"], ""],
+["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_2", ["agd_mag_dc15s_b"], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell"], ""]
 ]];
 _militaryLoadoutData set ["SMGs", [
-["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", ["3AS_60Rnd_EM30_mag"], [], ""]
+["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", ["agd_mag_dc15c_b"], [], ""]
 ]];
 
 private _mgs = [
-    ["agd_weapons_Z6_F", "", "", "", [], [], ""],
-    ["agd_weapons_DC15L_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_2", ["3AS_200Rnd_EM40_Mag"], [], "3AS_bipod_DC15L_F"]
+    ["agd_weapons_Z6_F", "", "", "", ["agd_mag_z6_b"], [], ""],
+    ["agd_weapons_DC15L_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_2", ["agd_mag_dc15l_b"], [], "3AS_bipod_DC15L_F"]
 ];
 
 _militaryLoadoutData set ["machineGuns", _mgs];
 
 private _marksmanRifles = [
-    ["agd_weapons_Valken38X_F", "", "3AS_Imp_Light_E11", "3AS_optic_VK38X_F", ["3AS_10Rnd_EM80_Mag"], [], "3AS_bipod_VK38X_F"],
-    ["agd_weapons_DC15A_F", "3AS_muzzle_DC15LE_F", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", [], [], "3AS_Imp_Bipod_DLT19"]
+    ["agd_weapons_Valken38X_F", "", "3AS_Imp_Light_E11", "3AS_optic_VK38X_F", ["agd_mag_vk38x_b"], [], "3AS_bipod_VK38X_F"],
+    ["agd_weapons_DC15A_F", "3AS_muzzle_DC15LE_F", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", ["agd_mag_dc15a_b"], [], "3AS_Imp_Bipod_DLT19"]
 ];
 
 _militaryLoadoutData set ["marksmanRifles", _marksmanRifles];
 
 _militaryLoadoutData set ["sniperRifles", [
-["agd_weapons_DC15X_F", "", "", "ls_cows_mercenarySniper_scope", ["3AS_10Rnd_EM100_Mag"], [], "3AS_Imp_Bipod_DLT19"],
-["agd_weapons_firepuncher", "", "", "", ["ls_magazine_firepuncher"], [], ""]
+["agd_weapons_DC15X_F", "", "", "ls_cows_mercenarySniper_scope", ["agd_mag_dc15x_b"], [], "3AS_Imp_Bipod_DLT19"],
+["agd_weapons_firepuncher", "", "", "", ["agd_mag_firepuncher"], [], ""]
 ]];
 _militaryLoadoutData set ["sidearms", [
 ["3AS_pistol_DC15SA_F", "", "", "", [], [], ""],
@@ -702,8 +702,8 @@ private _helmets = ["JLTS_CloneHelmetP2_CG"];
 _policeLoadoutData set ["helmets", _helmets];
 
 _policeLoadoutData set ["SMGs", [
-["agd_weapons_DP23_F", "", "3AS_Imp_Light_E11", "ls_cows_westar35s_scope", [], [], ""],
-["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "", [], [], ""]
+["agd_weapons_DP23_F", "", "3AS_Imp_Light_E11", "ls_cows_westar35s_scope", ["agd_mag_dp23_b"], [], ""],
+["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "", ["agd_mag_dc15c_b"], [], ""]
 ]];
 _policeLoadoutData set ["sidearms", ["3AS_pistol_DC15SA_F", "3AS_DC17S_F", "3AS_DC17S_Dual_F"]];
 
@@ -752,30 +752,30 @@ _militiaLoadoutData set ["helmets", ["JLTS_CloneHelmetP2"]];
 _militiaLoadoutData set ["slHat", ["JLTS_CloneHelmetBARC"]];
 
 _militiaLoadoutData set ["slRifles", [
-["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", [], [], ""],
-["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "", [], [], ""],
-["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "", [], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell", "3Rnd_SmokeRed_Grenade_shell"], ""],
-["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "", [], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell", "3Rnd_SmokeRed_Grenade_shell"], ""]
+["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", ["agd_mag_dc15a_b"], [], ""],
+["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "", ["agd_mag_dc15c_b"], [], ""],
+["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "", ["agd_mag_dc15s_b"], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell", "3Rnd_SmokeRed_Grenade_shell"], ""],
+["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "", ["agd_mag_dc15s_b"], ["ls_magazine_40mm_3Rnd_G75_HE", "3Rnd_Smoke_Grenade_shell", "3Rnd_SmokeRed_Grenade_shell"], ""]
 ]];
 _militiaLoadoutData set ["rifles", [
-["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", [], [], ""],
-["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "", ["3AS_45Rnd_EM50_Mag"], [], ""]
+["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_1", ["agd_mag_dc15c_b"], [], ""],
+["agd_weapons_DC15A_F", "", "3AS_Imp_Light_E11", "", ["agd_mag_dc15a_b"], [], ""]
 ]];
 _militiaLoadoutData set ["carbines", [
-["agd_weapons_DC15C_F", "", "ACE_DBAL_A3_Green", "3AS_Imp_Optic_1", ["3AS_60Rnd_EM30_mag"], [], ""],
-["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_2", ["3AS_40Rnd_EM40_Mag"], [], ""]
+["agd_weapons_DC15C_F", "", "ACE_DBAL_A3_Green", "3AS_Imp_Optic_1", ["agd_mag_dc15c_b"], [], ""],
+["agd_weapons_DC15C_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_2", ["agd_mag_dc15c_b"], [], ""]
 ]];
 _militiaLoadoutData set ["grenadeLaunchers", [
-["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_2", ["3AS_40Rnd_EM40_Mag"], ["ls_magazine_40mm_IM41_HE", "ls_magazine_40mm_IM41_HE", "1Rnd_Smoke_Grenade_shell"], ""],
-["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "", [], ["ls_magazine_40mm_3Rnd_G75_HE","ls_magazine_40mm_3Rnd_G75_HE","ls_magazine_40mm_3Rnd_G75_HE"], ""]
+["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_2", ["agd_mag_dc15s_b"], ["ls_magazine_40mm_IM41_HE", "ls_magazine_40mm_IM41_HE", "1Rnd_Smoke_Grenade_shell"], ""],
+["agd_weapons_DC15S_GL", "", "3AS_Imp_Light_E11", "", ["agd_mag_dc15s_b"], ["ls_magazine_40mm_3Rnd_G75_HE","ls_magazine_40mm_3Rnd_G75_HE","ls_magazine_40mm_3Rnd_G75_HE"], ""]
 ]];
 _militiaLoadoutData set ["SMGs", ["agd_weapons_DC15C_F", "agd_weapons_DP23_F", "agd_weapons_Cinnagaran_Carbine_F"]];
 _militiaLoadoutData set ["machineGuns", [
-["agd_weapons_Z6_F", "", "", "", [], [], ""]
+["agd_weapons_Z6_F", "", "", "", ["agd_mag_z6_b"], [], ""]
 ]];
 
-private _marksmanRifles = [["agd_weapons_Valken38X_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", [], [], ""]];
-private _sniperRifles = [["agd_weapons_DC15X_F", "", "", "3AS_optic_DC15C_F", [], [], ""]];
+private _marksmanRifles = [["agd_weapons_Valken38X_F", "", "3AS_Imp_Light_E11", "3AS_Imp_Optic_E11", ["agd_mag_vk38x_b"], [], ""]];
+private _sniperRifles = [["agd_weapons_DC15X_F", "", "", "3AS_optic_DC15C_F", ["agd_mag_dc15x_b"], [], ""]];
 
 _militiaLoadoutData set ["marksmanRifles", _marksmanRifles];
 _militiaLoadoutData set ["sniperRifles", _sniperRifles];

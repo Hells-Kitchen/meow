@@ -14,11 +14,11 @@ private _hasSFA = isClass (configFile >> "CfgPatches" >> "SFA_Core");
 //////////////////////////
 
 private _vehiclesCivCar = [
-    "ls_vehicle_v35", 1.8,
-    "ls_vehicle_105kLancer_civ", 1.4
+    "ls_vehicle_v35", 0.5,
+    "ls_vehicle_105kLancer_civ", 0.5
     ];
 private _vehiclesCivIndustrial = [
-    "JMSLLTE_C_veh_AA5_F", 1.0
+    "ls_vehicle_v35", 1.0
 ];
 private _vehiclesCivBoat = [
     "C_Boat_Civil_01_rescue_F", 0.1            // motorboats
@@ -27,18 +27,49 @@ private _vehiclesCivBoat = [
     ,"C_Boat_Transport_02_F", 1.0            // RHIB
     ,"C_Scooter_Transport_01_F", 0.5];
 private _vehiclesCivRepair = [
-    "JMSLLTE_C_veh_AA5sup_F", 0.3];
+    "ls_vehicle_v35", 0.3];
 private _vehiclesCivMedical = ["AGD_Truck_Civ", 0.1];
 private _vehiclesCivFuel = [
     "AGD_Truck_Civ_Fuel", 0.2];
 private _vehiclesCivHeli = ["3AS_Aegis_Shuttle_Civ_Green"];
 
 if (_hasKND) then {
-    // _vehiclesCivCar append ["KND_VEHICLE_CLASSNAME", 1];
+    _vehiclesCivIndustrial append [
+        "knd_vehicles_agrihauler_base",7
+    ];
+    _vehiclesCivRepair append [
+        "knd_vehicles_agrihauler_freight",8
+    ];
+    _vehiclesCivMedical append [
+        "knd_vehicles_agrihauler_base",1
+    ];
+    _vehiclesCivFuel append [
+        "knd_vehicles_agrihauler_fuel",8
+    ];
 };
+
 if (_hasLLTE) then {
-    // Add LLTE vehicles here.
+	_vehiclesCivCar append [
+        "JMSLLTE_C_veh_AA2_F",1,
+        "JMSLLTE_C_veh_g17_F",1,
+        "JMSLLTE_C_veh_v35_F",1,
+        "JMSLLTE_C_veh_v35c_F",1,
+        "JMSLLTE_C_veh_x34_F",1
+    ];
+    _vehiclesCivIndustrial append [
+        "JMSLLTE_C_veh_AA5_F",7
+    ];
+    _vehiclesCivRepair append [
+        "JMSLLTE_C_veh_AA5sup_F",8
+    ];
+    _vehiclesCivMedical append [
+        "JMSLLTE_C_veh_AA2_F",1
+    ];
+    _vehiclesCivFuel append [
+        "JMSLLTE_C_veh_AA5sup_F",8
+    ];
 };
+
 
 ["vehiclesCivCar", _vehiclesCivCar] call _fnc_saveToTemplate;
 
@@ -61,7 +92,7 @@ if (_hasLLTE) then {
 
 ["currencySymbol", "Credits"] call _fnc_saveToTemplate;
 
-["faces", [
+private _faces = [
     "GreekHead_A3_03",
 	"GreekHead_A3_04",
 	"GreekHead_A3_06",
@@ -111,7 +142,7 @@ if (_hasLLTE) then {
 	"TanoanHead_A3_08","RussianHead_4","LivonianHead_5","LivonianHead_2","LivonianHead_9","RussianHead_1","LivonianHead_6","LivonianHead_3","RussianHead_3",
 	"LivonianHead_1","RussianHead_2","LivonianHead_10","LivonianHead_8","LivonianHead_4","LivonianHead_7","RussianHead_5","Sturrock",
 	"WhiteHead_22_l","WhiteHead_22_sa","WhiteHead_22_a"
-]] call _fnc_saveToTemplate;
+];
 ["faces", _faces] call _fnc_saveToTemplate;
 
 if (_hasSFA) then {
@@ -159,7 +190,6 @@ private _civUniforms = [
     "AGD_Worker_Uniform8",
     "AGD_Worker_Uniform9"
 ];
-
 private _pressUniforms = [
     "AGD_Worker_Uniform9"
     ];
@@ -177,8 +207,20 @@ private _workerUniforms = [
     ];
 
 private _dlcUniforms = [];
-if (_hasKND) then {
-    // _civUniforms append ["KND_UNIFORM_CLASSNAME"];
+if (_hasLLTE) then {
+	_civUniforms append [
+        "JMSLLTE_c_genshirt_beige_F_CombatUniform",
+        "JMSLLTE_c_genshirt_blue_F_CombatUniform",
+        "JMSLLTE_c_genshirt2_beige_F_CombatUniform",
+        "JMSLLTE_c_genshirt2_black_F_CombatUniform",
+        "JMSLLTE_EmpNavyCrew_red_F_CombatUniform",
+        "JMSLLTE_ScumPilotJack_blue_F_CombatUniform"
+    ];
+    _workerUniforms append [
+        "JMSLLTE_c_jumpsuit_blue_F_CombatUniform",
+        "JMSLLTE_c_jumpsuit_green_F_CombatUniform",
+        "JMSLLTE_c_jumpsuit_sand_F_CombatUniform"
+    ];
 };
 
 ["uniforms", _civUniforms + _pressUniforms + _workerUniforms + _dlcUniforms] call _fnc_saveToTemplate;

@@ -13,6 +13,7 @@ class CfgPatches
         authors[] = { AUTHOR};
         authorUrl = "";
         VERSION_CONFIG;
+        skipWhenMissingDependencies = 1;
     };
 };
 

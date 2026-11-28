@@ -8,11 +8,12 @@ class CfgPatches
         units[] = {};
         weapons[] = {ITEM_LIST};
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {"agd_weapons"};
+        requiredAddons[] = {"agd_weapons","JMSLLTE_empire_mod"};
         author = AUTHOR;
         authors[] = { AUTHOR};
         authorUrl = "";
         VERSION_CONFIG;
+        skipWhenMissingDependencies = 1;
     };
 };
 

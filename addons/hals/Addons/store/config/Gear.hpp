@@ -13,7 +13,7 @@ class handgunsAGD
 
 class riflesAGD
 {
-	displayName = "Blaster Rifles"
+	displayName = "Blaster Rifles";
 	picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\primaryWeapon_ca.paa";
 
 	ITEM(agd_weapon_bk43, 350, RIFLE_STOCK);
@@ -52,7 +52,7 @@ class riflesAGD
 
 class sniperRiflesAGD
 {
-	displayName = "Blaster Sniper Rifles"
+	displayName = "Blaster Sniper Rifles";
 	picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\primaryWeapon_ca.paa";
 
 	ITEM(agd_weapons_DymekSniperRifle_F, 1600, RIFLE_STOCK);

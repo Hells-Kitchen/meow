@@ -38,3 +38,4 @@ class SensorTemplateNV;
 
 #include "CfgVehicles.hpp"
 #include "CfgWeapons.hpp"
+#include "CfgGlasses.hpp"

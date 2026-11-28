@@ -141,11 +141,19 @@ class CfgMagazines
     #include "vanilla/AA.hpp"
     #include "vanilla/AT.hpp"
     #include "vanilla/mags.hpp"
+    #include "mags/magazines.hpp"
+    #include "mags/special.hpp"
+    #include "mags/firepuncher.hpp"
 };
 
 class CfgAmmo
 {
     #include "ammo/aa_rockets.hpp"
     #include "ammo/at_rockets.hpp"
+    #include "ammo/master.hpp"
+    #include "ammo/ammo.hpp"
+    #include "ammo/special.hpp"
+    #include "ammo/firepuncher.hpp"
 };
 
+#include "CfgMagazineWells.hpp"

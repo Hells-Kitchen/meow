@@ -4,7 +4,7 @@
 #define PREFIX agd
 
 #define AUTHOR QUOTE(Hell's Kitchen Incorporated)
-#define MOD_NAME_BEAUTIFIED QUOTE(A Galaxy Divided 2)
+#define MOD_NAME_BEAUTIFIED QUOTE(A Galaxy Divided Remastered)
 
 #include "script_version.hpp"
 
@@ -24,15 +24,15 @@
 
 #ifdef SUBCOMPONENT
     #ifdef SUBCOMPONENT_BEAUTIFIED
-        #define COMPONENT_NAME QUOTE(A Galaxy Divided 2 - SUBCOMPONENT_BEAUTIFIED)
+        #define COMPONENT_NAME QUOTE(A Galaxy Divided Remastered - SUBCOMPONENT_BEAUTIFIED)
     #else
-        #define COMPONENT_NAME QUOTE(A Galaxy Divided 2 - SUBCOMPONENT)
+        #define COMPONENT_NAME QUOTE(A Galaxy Divided Remastered - SUBCOMPONENT)
     #endif
 #else
     #ifdef COMPONENT_BEAUTIFIED
-        #define COMPONENT_NAME QUOTE(A Galaxy Divided 2 - COMPONENT_BEAUTIFIED)
+        #define COMPONENT_NAME QUOTE(A Galaxy Divided Remastered - COMPONENT_BEAUTIFIED)
     #else
-        #define COMPONENT_NAME QUOTE(A Galaxy Divided 2 - COMPONENT)
+        #define COMPONENT_NAME QUOTE(A Galaxy Divided Remastered - COMPONENT)
     #endif
 #endif
 

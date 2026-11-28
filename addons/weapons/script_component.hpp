@@ -14,4 +14,7 @@
     #define DEBUG_SETTINGS DEBUG_SETTINGS_WEAPONS
 #endif
 
+#include "script_macros.hpp"
 #include "\z\agd\addons\main\script_macros.hpp"
+
+

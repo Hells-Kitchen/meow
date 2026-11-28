@@ -11,7 +11,7 @@ class Header
 {
 	gameType = "ANTI";
 	minplayers = 1;
-	maxplayers = 35;
+	maxplayers = 41;
 };
 
 class CfgTaskEnhancements

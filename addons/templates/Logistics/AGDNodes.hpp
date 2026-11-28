@@ -790,3 +790,17 @@ class knd_vehicles_civilians_agrihauler_data_Truck_p3d : TRIPLES(ADDON,Nodes,Bas
         };
     };
 };
+class 3as_3AS_CIS_Wheeled_Combat_Speeder_Model_3AS_CIS_Combat_Speeder_F_p3d : TRIPLES(ADDON,Nodes,Base)
+{
+    class Nodes
+    {
+        class Node1
+        {
+            offset[] = {1,0.6,-0.5};
+        };
+        class Node2
+        {
+            offset[] = {1,-0.2,-0.5};
+        };
+    };
+};
