@@ -23,18 +23,18 @@ private _hasLLTE = isClass (configFile >> "CfgPatches" >> "JMSLLTE_empire_mod");
 ["equipmentBox", "Box_AAF_Equip_F"] call _fnc_saveToTemplate; //Changeing this from default will require you to define logistics attachement offset for the box type
 
 private _vehiclesBasic = ["WM_ITT_Imperial"];
-private _vehiclesLightUnarmed = ["WM_74Z_Imperial_Brown"];
+private _vehiclesLightUnarmed = ["AGD_KFZ"];
 private _vehiclesLightArmed = ["WM_ITT_Imperial"];
-private _vehiclesTrucks = ["WM_ITT_Imperial"];
-private _vehiclesCargoTrucks = ["3AS_ITT_Logistic"];
-private _vehiclesAmmoTrucks = ["AGD_Truck_Imp_Ammo"];
-private _vehiclesRepairTrucks = ["AGD_Truck_Imp_Repair"];
-private _vehiclesFuelTrucks = ["AGD_Truck_Imp_Fuel"];
+private _vehiclesTrucks = ["AGD_KFZ"];
+private _vehiclesCargoTrucks = ["AGD_KFZCargo"];
+private _vehiclesAmmoTrucks = ["AGD_KFZAmmo"];
+private _vehiclesRepairTrucks = ["AGD_KFZRepair"];
+private _vehiclesFuelTrucks = ["AGD_KFZFuel"];
 private _vehiclesMedical = ["3AS_ITT_Medical"];
 private _vehiclesAPCs = ["3AS_PX10_IMP_F", "3AS_PX10_IMP_UP", "WM_ATST"];
 private _vehiclesTanks = ["WM_M1", "3AS_Jug_Imperial", "3AS_ATAT", "3AS_ATTE_Imperial"];
 private _vehiclesAA = ["3AS_RX200_Base"];
-private _vehiclesLightAPCs = ["WM_74Z_Imperial_Brown"];
+private _vehiclesLightAPCs = ["AGD_KFZ"];
 private _vehiclesIFVs = [];
 
 private _vehiclesDropPod = ["3AS_EscapePod"];
@@ -65,11 +65,11 @@ private _uavsAttack = [];
 private _uavsPortable = ["3AS_H3NR1_Drone_Scout_Imperial"];
 
 private _vehiclesMilitiaLightArmed = ["3AS_ITT_Logistic"];
-private _vehiclesMilitiaTrucks = ["3AS_ITT_Logistic"];
-private _vehiclesMilitiaCars = ["WM_74Z_Imperial_Brown"];
+private _vehiclesMilitiaTrucks = ["AGD_KFZ"];
+private _vehiclesMilitiaCars = ["AGD_KFZ"];
 private _vehiclesMilitiaAPCs = ["3AS_PX10_IMP_F"];
 
-private _vehiclesPolice = ["WM_74Z_Imperial_Brown"];
+private _vehiclesPolice = ["AGD_KFZ"];
 
 if (_hasKND) then {
 	_vehiclesBasic append ["knd_vehicles_imperial_cph"];

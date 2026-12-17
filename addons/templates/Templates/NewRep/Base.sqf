@@ -33,11 +33,11 @@ private _hasContact = "enoch" in A3A_enabledDLC;
 private _vehiclesBasic = ["WM_V25_Speeder"];
 private _vehiclesLightUnarmed = ["JMSLLTE_O_veh_AA2_NR_F"];
 private _vehiclesLightArmed = ["WM_V25_Speeder","AGD_Rebel_Speeder_armed"];
-private _vehiclesTrucks = ["AGD_NewRepub_ITT"];
-private _vehiclesCargoTrucks = ["AGD_NewRepub_ITT_Logistic"];
-private _vehiclesAmmoTrucks = ["AGD_PX10_NewRepub_R3"];
-private _vehiclesRepairTrucks = ["AGD_PX10_NewRepub_R3"];
-private _vehiclesFuelTrucks = ["AGD_PX10_NewRepub_R3"];
+private _vehiclesTrucks = ["AGD_KFZ_NR","AGD_NewRepub_ITT"];
+private _vehiclesCargoTrucks = ["AGD_KFZCargo_NR"];
+private _vehiclesAmmoTrucks = ["AGD_KFZAmmo_NR"];
+private _vehiclesRepairTrucks = ["AGD_KFZRepair_NR"];
+private _vehiclesFuelTrucks = ["AGD_KFZFuel_NR"];
 private _vehiclesMedical = ["AGD_NewRepub_ITT_Medical"];
 private _vehiclesAPCs = ["AGD_PX10_NewRepub", "3AS_PX10_REB_UP"];
 private _vehiclesTanks = ["WM_AAC_Speeder_Rocket", "3AS_AAT_Rebel", "3AS_AAT_Rebel_Heavy", "3AS_ATAP_Rebel", "WM_AAC_Speeder"];
@@ -61,7 +61,7 @@ private _vehiclesArtillery = ["WM_AAC_Speeder_Artillery"];
 private _uavsAttack = ["O_T_UAV_04_CAS_F"];
 private _uavsPortable = ["JLTS_UAV_prowler_cis"];
 private _vehiclesMilitiaLightArmed = ["WM_V25_Speeder", "AGD_Rebel_Speeder_armed"];
-private _vehiclesMilitiaTrucks = ["AGD_NewRepub_ITT_Logistic"];
+private _vehiclesMilitiaTrucks = ["AGD_KFZ_NR"];
 private _vehiclesMilitiaCars = ["AGD_Rebel_Speeder_Unarmed"];
 private _vehiclesMilitiaAPCs = ["AGD_PX10_NewRepub"];
 private _vehiclesPolice = ["WM_V25_Speeder"];
@@ -538,7 +538,7 @@ _policeLoadoutData set ["helmets", _helmets];
 
 _policeLoadoutData set ["SMGs", [
 ["WM_DH17", "", "acc_flashlight", "", [], [], ""],
-["AGD_RK3", "", "acc_flashlight", "", [], [], ""],
+["agd_weapons_A280", "", "acc_flashlight", "", [], [], ""],
 ["JLTS_RG4D", "", "acc_flashlight", "", [], [], ""]
 ]];
 _policeLoadoutData set ["sidearms", ["3AS_A180_F"]];

@@ -8,6 +8,7 @@ class GWEAPON(b1na): 3AS_DC17S_F {
     scope = 2;
     magazines[] = {QGMAG(a180_b)};
     magazineWell[] = {QGMAGWELL(a180)};
+    author = "Losss";
     class WeaponSlotsInfo{
 
         allowedSlots[] = {901};

@@ -1,5 +1,7 @@
 private _hasKND = isClass (configFile >> "CfgPatches" >> "knd_common");
 private _hasLLTE = isClass (configFile >> "CfgPatches" >> "JMSLLTE_empire_mod");
+private _hasATOT = isClass (configFile >> "CfgPatches" >> "ATOT_Passage");
+private _hasATXT = isClass (configFile >> "CfgPatches" >> "ATXT_Modatxt_walker");
 
 //Read clone armor type param (0 = standard mix, 1 = phase 1, 2 = phase 2, 3 = 501st)
 private _cloneArmorType = missionNamespace getVariable ["A3UE_RebelCloneArmorType", 0];
@@ -73,11 +75,11 @@ private _vehiclesMilitiaCars = ["3AS_BarcSideCar"];
 private _vehiclesMilitiaAPCs = ["3AS_PX10_IMP_F"];
 private _vehiclesPolice = ["3AS_BarcSideCar"];
 
-if (_hasKND) then {
-    // _vehiclesBasic append ["KND_VEHICLE_CLASSNAME"];
+if (_hasATOT) then {
+    _vehiclesAPCs append ["ATOT_Passage"];
 };
-if (_hasLLTE) then {
-    // Add LLTE vehicles here.
+if (_hasATXT) then {
+    _vehiclesTanks append ["ATXT_Walker_Republic"];
 };
 
 ["vehiclesBasic", _vehiclesBasic] call _fnc_saveToTemplate; 			//this line determines basic vehicles, the lightest kind available. -- Example: ["vehiclesBasic", ["B_Quadbike_01_F"]] -- Array, can contain multiple assets

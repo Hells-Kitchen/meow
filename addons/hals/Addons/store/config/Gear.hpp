@@ -471,104 +471,166 @@ class magazinesAGD
 	// Pistols, SMGs
 	///////////////////////////////////////////////////////
 
-	class 3AS_18Rnd_EM20_Mag {
-		price = 15;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_a180_b { price = 15; stock = MAGAZINE_STOCK; };
+	class agd_mag_a180_r { price = 15; stock = MAGAZINE_STOCK; };
+	class agd_mag_a180_y { price = 15; stock = MAGAZINE_STOCK; };
+	class agd_mag_a180_g { price = 15; stock = MAGAZINE_STOCK; };
+	class agd_mag_a180_p { price = 15; stock = MAGAZINE_STOCK; };
+	class agd_mag_a180_i { price = 15; stock = MAGAZINE_STOCK; };
+	class agd_mag_a180_o { price = 15; stock = MAGAZINE_STOCK; };
 
 	class 3AS_8Rnd_EY40_Mag {
 		price = 25;
 		stock = MAGAZINE_STOCK;
 	};
 
-	class 3AS_15Rnd_EC30_mag {
-		price = 30;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_16Rnd_EC20_Mag {
-		price = 30;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_16Rnd_EY20_Mag {
-		price = 30;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_dc15sa_b { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15sa_r { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15sa_y { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15sa_g { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15sa_p { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15sa_i { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15sa_o { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17s_b { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17s_r { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17s_y { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17s_g { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17s_p { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17s_i { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17s_o { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_r_b { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_r_r { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_r_y { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_r_g { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_r_p { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_r_i { price = 30; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_r_o { price = 30; stock = MAGAZINE_STOCK; };
 	class 3AS_18Rnd_EM20_EC17_Mag {
 		price = 50;
 		stock = MAGAZINE_STOCK;
 	};
-	class 3AS_20Rnd_EG20_mag {
-		price = 50;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_15Rnd_EC20_SE14R_Mag {
-		price = 50;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_s5_b { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_s5_r { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_s5_y { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_s5_g { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_s5_p { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_s5_i { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_s5_o { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_se14r_b { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_se14r_r { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_se14r_y { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_se14r_g { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_se14r_p { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_se14r_i { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_se14r_o { price = 50; stock = MAGAZINE_STOCK; };
 
 
 	///////////////////////////////////////////////////////
 	// RIFLES
 	///////////////////////////////////////////////////////
 
-	class 3AS_40Rnd_EM50_Mag {
-		price = 100;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_100Rnd_EC40_mag {
-		price = 110;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_a50_b { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a50_r { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a50_y { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a50_g { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a50_p { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a50_i { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a50_o { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17m_b { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17m_r { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17m_y { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17m_g { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17m_p { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17m_i { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17m_o { price = 110; stock = MAGAZINE_STOCK; };
 
 	class agd_weapons_spaceAK_mag {
 		price = 65;
 		stock = MAGAZINE_STOCK;
 	};
-	class WM_DH17_Mag {
-		price = 75;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_dh17_b { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_dh17_r { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_dh17_y { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_dh17_g { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_dh17_p { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_dh17_i { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_dh17_o { price = 75; stock = MAGAZINE_STOCK; };
 	class agd_weapons_spaceAR1_mag {
 		price = 75;
 		stock = MAGAZINE_STOCK;
 	};
-	class ls_magazine_westar35c {
-		price = 75;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_westar35c_b { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35c_r { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35c_y { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35c_g { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35c_p { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35c_i { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35c_o { price = 75; stock = MAGAZINE_STOCK; };
 	class ls_magazine_westar35s_scatter {
 		price = 65;
 		stock = MAGAZINE_STOCK;
 	};
-	class ls_magazine_westar35s {
-		price = 65;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_westar35s_b { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35s_r { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35s_y { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35s_g { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35s_p { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35s_i { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar35s_o { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_zh73_b { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_zh73_r { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_zh73_y { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_zh73_g { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_zh73_p { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_zh73_i { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_zh73_o { price = 75; stock = MAGAZINE_STOCK; };
 	class JLTS_E5_mag {
 		price = 65;
 		stock = MAGAZINE_STOCK;
 	};
-	class 3AS_40Rnd_EM40_E11_Mag {
-		price = 75;
-		stock = MAGAZINE_STOCK;
-	};
-	class WM_E11D_Mag {
-		price = 75;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_e5_b { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5_r { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5_y { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5_g { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5_p { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5_i { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5_o { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11_b { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11_r { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11_y { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11_g { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11_p { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11_i { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11_o { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11d_b { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11d_r { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11d_y { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11d_g { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11d_p { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11d_i { price = 75; stock = MAGAZINE_STOCK; };
+	class agd_mag_e11d_o { price = 75; stock = MAGAZINE_STOCK; };
 
-	class 3AS_45Rnd_EC50_Mag {
-		price = 100;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_50Rnd_EM50_Mag {
-		price = 100;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_60Rnd_EC50_Mag {
-		price = 110;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_dc15a_b { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15a_r { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15a_y { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15a_g { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15a_p { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15a_i { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15a_o { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a280_b { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a280_r { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a280_y { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a280_g { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a280_p { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a280_i { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_a280_o { price = 100; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar_m5_b { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar_m5_r { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar_m5_y { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar_m5_g { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar_m5_p { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar_m5_i { price = 110; stock = MAGAZINE_STOCK; };
+	class agd_mag_westar_m5_o { price = 110; stock = MAGAZINE_STOCK; };
 
 	class JLTS_SBB3_mag {
 		price = 50;
@@ -600,42 +662,70 @@ class magazinesAGD
 	///////////////////////////////////////////////////////
 	// DMRs, Sniper Rifles
 	///////////////////////////////////////////////////////
-	class 3AS_10Rnd_EY80_Mag {
-		price = 150;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_dymek_s_b { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_s_r { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_s_y { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_s_g { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_s_p { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_s_i { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_s_o { price = 150; stock = MAGAZINE_STOCK; };
 	class ls_magazine_firepuncher {
 		price = 300;
 		stock = MAGAZINE_STOCK;
 	};
+	class agd_mag_firepuncher { price = 300; stock = MAGAZINE_STOCK; };
+	class agd_mag_firepuncher_emp { price = 300; stock = MAGAZINE_STOCK; };
+	class agd_mag_firepuncher_exp { price = 300; stock = MAGAZINE_STOCK; };
 
-	class 3AS_10Rnd_EC100_Mag {
-		price = 175;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_10Rnd_EC80_Mag {
-		price = 150;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_5Rnd_EC80_mag {
-		price = 150;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_dc15x_b { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15x_r { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15x_y { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15x_g { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15x_p { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15x_i { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15x_o { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_vk38x_b { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_vk38x_r { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_vk38x_y { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_vk38x_g { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_vk38x_p { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_vk38x_i { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_vk38x_o { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17ms_b { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17ms_r { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17ms_y { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17ms_g { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17ms_p { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17ms_i { price = 150; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc17ms_o { price = 150; stock = MAGAZINE_STOCK; };
 
 	class JLTS_E5S_mag {
 		price = 175;
 		stock = MAGAZINE_STOCK;
 	};
+	class agd_mag_e5s_b { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5s_r { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5s_y { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5s_g { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5s_p { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5s_i { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5s_o { price = 175; stock = MAGAZINE_STOCK; };
 
-	class 3AS_10Rnd_EM100_DLT19X_Mag {
-		price = 175;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_dlt19x_b { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19x_r { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19x_y { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19x_g { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19x_p { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19x_i { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19x_o { price = 175; stock = MAGAZINE_STOCK; };
 	
-	class ls_magazine_mercenarySniper {
-		price = 175;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_mercenarySniper_b { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_mercenarySniper_r { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_mercenarySniper_y { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_mercenarySniper_g { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_mercenarySniper_p { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_mercenarySniper_i { price = 175; stock = MAGAZINE_STOCK; };
+	class agd_mag_mercenarySniper_o { price = 175; stock = MAGAZINE_STOCK; };
 
 	class agd_weapons_SpaceDMR1_mag {
 		price = 175;
@@ -654,26 +744,45 @@ class magazinesAGD
 		price = 225;
 		stock = MAGAZINE_STOCK;
 	};
+	class agd_mag_e5c_b { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5c_r { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5c_y { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5c_g { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5c_p { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5c_i { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_e5c_o { price = 225; stock = MAGAZINE_STOCK; };
 	class agd_weapons_spaceLMG1_mag {
 		price = 225;
 		stock = MAGAZINE_STOCK;
 	};
-	class WM_T21_mag {
-		price = 225;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_200Rnd_EC40_Mag {
-		price = 350;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_200Rnd_EM40_DLT19_Mag {
-		price = 375;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_300Rnd_EC60_Mag {
-		price = 375;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_t21_b { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_t21_r { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_t21_y { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_t21_g { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_t21_p { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_t21_i { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_t21_o { price = 225; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15l_b { price = 350; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15l_r { price = 350; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15l_y { price = 350; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15l_g { price = 350; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15l_p { price = 350; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15l_i { price = 350; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15l_o { price = 350; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19_b { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19_r { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19_y { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19_g { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19_p { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19_i { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_dlt19_o { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_z6_b { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_z6_r { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_z6_y { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_z6_g { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_z6_p { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_z6_i { price = 375; stock = MAGAZINE_STOCK; };
+	class agd_mag_z6_o { price = 375; stock = MAGAZINE_STOCK; };
 
 	///////////////////////////////////////////////////////
 	// SMGs
@@ -683,18 +792,34 @@ class magazinesAGD
 		price = 50;
 		stock = MAGAZINE_STOCK;
 	};
-	class 3AS_45Rnd_EY50_Mag {
-		price = 65;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_60Rnd_EC30_mag {
-		price = 65;
-		stock = MAGAZINE_STOCK;
-	};
-	class 3AS_50Rnd_EG40_Mag {
-		price = 65;
-		stock = MAGAZINE_STOCK;
-	};
+	class agd_mag_acpr_b { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_acpr_r { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_acpr_y { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_acpr_g { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_acpr_p { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_acpr_i { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_acpr_o { price = 50; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_c_b { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_c_r { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_c_y { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_c_g { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_c_p { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_c_i { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dymek_c_o { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15s_b { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15s_r { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15s_y { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15s_g { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15s_p { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15s_i { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_dc15s_o { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_cinnagaran_b { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_cinnagaran_r { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_cinnagaran_y { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_cinnagaran_g { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_cinnagaran_p { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_cinnagaran_i { price = 65; stock = MAGAZINE_STOCK; };
+	class agd_mag_cinnagaran_o { price = 65; stock = MAGAZINE_STOCK; };
 };
 
 class miscAGD

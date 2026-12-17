@@ -12,7 +12,7 @@ private _hasLLTE = isClass (configFile >> "CfgPatches" >> "JMSLLTE_empire_mod");
 ["flagMarkerType", "Remnants"] call _fnc_saveToTemplate;
 
 private _vehiclesBasic = ["WM_ITT_Imperial"];
-private _vehiclesLightUnarmed = ["3AS_ISP"];
+private _vehiclesLightUnarmed = ["AGD_KFZ"];
 private _vehiclesLightArmed = ["3AS_ITT"];
 private _vehiclesTrucks = ["AGD_ITT_Unarmed"];
 private _vehiclesAT = ["3AS_PX10_IMP_F","WM_ATST"];
